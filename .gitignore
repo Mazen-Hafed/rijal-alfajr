@@ -1,0 +1,14 @@
+# Private Android signing key & local credentials (NEVER commit!)
+*.keystore
+*.jks
+*.idsig
+android-app/signing.local.ps1
+
+# Generated Android build outputs & copied assets
+android-app/build/
+android-app/assets/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
