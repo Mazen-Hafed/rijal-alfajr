@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#061410" />
+  <title>تحميل تطبيق رجال الفجر</title>
+  <meta name="description" content="لتحميل تطبيق رجال الفجر للأندرويد مباشرةً — المصحف الكامل والتفسير، متتبع الصلوات وبستان الفجر بدون إنترنت." />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <link rel="apple-touch-icon" href="./icon.png" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="تحميل تطبيق رجال الفجر" />
+  <meta property="og:description" content="لتحميل تطبيق رجال الفجر للأندرويد مباشرةً — المصحف الكامل والتفسير، متتبع الصلوات وبستان الفجر بدون إنترنت." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mazen-hafed.github.io/rijal-alfajr/" />
+  <meta property="og:image" content="https://mazen-hafed.github.io/rijal-alfajr/icon.png" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="تحميل تطبيق رجال الفجر" />
+  <meta name="twitter:description" content="لتحميل تطبيق رجال الفجر للأندرويد مباشرةً — المصحف الكامل والتفسير، متتبع الصلوات وبستان الفجر بدون إنترنت." />
+  <meta name="twitter:image" content="https://mazen-hafed.github.io/rijal-alfajr/icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-deep: #061410;
+      --bg-emerald: #0d2820;
+      --gold-1: #f5d076;
+      --gold-2: #d4a03a;
+      --gold-3: #b38022;
+      --text-main: #f6f3e8;
+      --text-muted: rgba(235, 229, 210, 0.76);
+      --text-dim: rgba(220, 212, 188, 0.56);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100%;
+    }
+
+    body {
+      font-family: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 50% 18%, rgba(212, 160, 58, 0.16), transparent 44%),
+        radial-gradient(circle at 18% 82%, rgba(22, 92, 68, 0.34), transparent 52%),
+        radial-gradient(circle at 82% 76%, rgba(16, 72, 54, 0.28), transparent 48%),
+        linear-gradient(165deg, var(--bg-emerald) 0%, #091d17 48%, var(--bg-deep) 100%);
+      background-attachment: fixed;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      position: relative;
+      width: 100%;
+      max-width: 420px;
+      padding: 36px 26px 26px;
+      border-radius: 28px;
+      background: linear-gradient(180deg, rgba(16, 44, 35, 0.72) 0%, rgba(7, 22, 17, 0.86) 100%);
+      border: 1px solid rgba(245, 208, 118, 0.22);
+      box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(255, 240, 195, 0.14);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      text-align: center;
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: 28px;
+      pointer-events: none;
+      background: radial-gradient(circle at 50% 0%, rgba(245, 208, 118, 0.22), transparent 52%);
+    }
+
+    .icon-wrap {
+      position: relative;
+      width: 108px;
+      height: 108px;
+      margin: 0 auto 20px;
+      border-radius: 24px;
+      padding: 2px;
+      background: linear-gradient(145deg, rgba(245, 208, 118, 0.75), rgba(212, 160, 58, 0.2));
+      box-shadow:
+        0 14px 32px rgba(0, 0, 0, 0.45),
+        0 0 28px rgba(212, 160, 58, 0.16);
+    }
+
+    .icon-wrap img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+      border-radius: 22px;
+      background: #091c16;
+    }
+
+    h1 {
+      font-size: 1.95rem;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      color: var(--text-main);
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 0.98rem;
+      font-weight: 600;
+      line-height: 1.75;
+      color: var(--text-muted);
+      max-width: 340px;
+      margin: 0 auto 26px;
+    }
+
+    .btn-download {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 58px;
+      padding: 14px 22px;
+      border-radius: 16px;
+      text-decoration: none;
+      color: #161105;
+      font-size: 1.08rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #fbe093 0%, var(--gold-1) 35%, var(--gold-2) 100%);
+      border: 1px solid rgba(255, 245, 205, 0.65);
+      box-shadow:
+        0 12px 28px rgba(212, 160, 58, 0.32),
+        inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn-download:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.04);
+      box-shadow:
+        0 16px 34px rgba(212, 160, 58, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    }
+
+    .btn-download:active {
+      transform: translateY(0) scale(0.985);
+      box-shadow: 0 6px 18px rgba(212, 160, 58, 0.28);
+    }
+
+    .btn-download:focus-visible {
+      outline: 3px solid rgba(245, 208, 118, 0.6);
+      outline-offset: 3px;
+    }
+
+    .btn-download svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+
+    .meta {
+      margin-top: 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      line-height: 1.5;
+    }
+
+    .dl-status {
+      display: none;
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(25, 135, 84, 0.16);
+      border: 1px solid rgba(110, 215, 160, 0.32);
+      color: #d6f5e3;
+      font-size: 0.86rem;
+      font-weight: 600;
+      line-height: 1.7;
+      text-align: center;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .dl-status.show {
+      display: flex;
+      animation: fadeIn 0.28s ease;
+    }
+
+    .dl-status svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      margin-top: 3px;
+      color: #7ee2ab;
+    }
+
+    .footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(245, 208, 118, 0.12);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-dim);
+    }
+
+    .footer a {
+      color: var(--gold-1);
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+
+    .footer a:hover {
+      opacity: 0.82;
+      text-decoration: underline;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 380px) {
+      .card {
+        padding: 30px 20px 22px;
+        border-radius: 24px;
+      }
+
+      .icon-wrap {
+        width: 96px;
+        height: 96px;
+      }
+
+      h1 {
+        font-size: 1.72rem;
+      }
+
+      .subtitle {
+        font-size: 0.92rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="icon-wrap">
+      <img src="./icon.png" alt="أيقونة تطبيق رجال الفجر" width="108" height="108" />
+    </div>
+
+    <h1>رجال الفجر</h1>
+    <p class="subtitle">لتحميل تطبيق رجال الفجر للأندرويد مباشرةً — المصحف الكامل والتفسير، متتبع الصلوات وبستان الفجر بدون إنترنت.</p>
+
+    <a
+      id="downloadBtn"
+      class="btn-download"
+      href="https://raw.githubusercontent.com/Mazen-Hafed/rijal-alfajr/main/RijalAlFajr.apk"
+      download="RijalAlFajr.apk"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+        <polyline points="7 10 12 15 17 10" />
+        <line x1="12" y1="15" x2="12" y2="3" />
+      </svg>
+      <span>تحميل التطبيق الآن</span>
+    </a>
+
+    <p class="meta">للأندرويد &bull; الإصدار 2.5 &bull; 14 MB &bull; مجاني 100%</p>
+
+    <div id="dlStatus" class="dl-status" role="status" aria-live="polite">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+        <polyline points="22 4 12 14.01 9 11.01" />
+      </svg>
+      <span>بدأ التحميل من المتصفح... بعد انتهاء التحميل افتح ملف RijalAlFajr.apk واضغط «تثبيت».</span>
+    </div>
+
+    <footer class="footer">
+      يعمل بالكامل بدون إنترنت &bull;
+      <a href="https://sites.google.com/view/rijal-alfajr-privacy/home" target="_blank" rel="noopener">سياسة الخصوصية</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('downloadBtn');
+      var status = document.getElementById('dlStatus');
+      if (btn && status) {
+        btn.addEventListener('click', function () {
+          status.classList.add('show');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
